@@ -1,1 +1,96 @@
 
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+  </head>
+  <body>
+    <h2 align=center> STUDENT REGISTRATION FORM</h2>
+    <form action="#" method="post">
+    <fieldset>
+        <legend>Student details
+        </legend>
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname" required>
+        <br><br>
+        <label for="email">Email:</label>
+        <input type="email" id="fullname" name="fullname" required>
+        <br><br>
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required placeholder="**********">
+        <br><br>
+        <label for="Date of birth">Date of birth:</label>
+        <input type="date" id="DOB" name="DOB" required placeholder="dd/xx/yyyy">
+        <br><br>
+    </fieldset>
+
+    <fieldset>
+        <legend>Gender</legend>
+        <input type="radio" id="male" name="gender" value="Male">
+        <label for="male">Male</label>
+        <br>
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Course selection</legend>
+         <label for="Courses">Choose a course</label>
+         <select id="course" name="course" required>
+         <option value="">---Select course---</option>
+         <option value="UI/UX Design">UI/UX Design</option>
+         <option value="Digital Marketing">Digital Marketing</option>
+         <option value="Web Development">Web development</option>
+         <option value="Cyber Security">Cyber Security</option>
+         <option value="Data Analysis">Data Analysis</option>
+      </select>
+      </fieldset>   
+
+      <fieldset>
+          <legend>Interest</legend>
+        <div>
+          <input type="checkbox" id="Web Design" name="interest" value="Web Design">
+          <label for="Web Design">Web Design</label>
+        </div>
+
+      <input type="checkbox" id="Coding and Programming" name="interest" value="Coding and Programming">
+      <label for="Coding and Programming">Coding and Programming</label>
+
+    <br>
+
+      <input type="checkbox" id="data" name="interest" value="Data Visualisation"
+      <label for="data">Data Visualisation</label>
+
+    <br>
+        
+    <input type="checkbox" id="marketing" name="interest" value="Social Media Marketing">
+    <label for="marketing">Social Media Marketing</label>
+
+    <br>
+
+    <input type="checkbox" id="graphic" name="interest" value="Graphic design">
+    <label for="Graphic design">Graphic design</label>
+
+    <br>
+
+    <input type ="checkbox" id="research" name="interest" value="Research and Data Analysis">
+    <label for="research">Research and Data Analysis</label>
+        
+      </fieldset>
+    
+    <br><br>
+
+    <label for="message">Message:</label>
+    <br>
+    <textarea id="Message" name="message" placeholder="Enter your message here...."></textarea>
+
+    <br><br>
+
+  <button type="Reset">Reset</button> 
+  <button type="Submit">Submit</button>    
+    </form>
+  </body>
+</html>
